@@ -1,11 +1,10 @@
 # yt-audio installer — Windows (PowerShell)
 # One-line install (run in PowerShell):
-#   irm <URL> | iex
 $ErrorActionPreference = "Stop"
 
 $ScriptUrl = $env:YT_AUDIO_URL
 if (-not $ScriptUrl) {
-    $ScriptUrl = "https://raw.githubusercontent.com/YOUR_USER/yt-audio/main/yt-audio.py"
+    $ScriptUrl = "https://raw.githubusercontent.com/late8b/Portable-youtube-audio-downloader-for-windows-mac-and-linux/main/yt-audio.py"
 }
 $InstallDir = Join-Path $env:USERPROFILE "yt-audio"
 
@@ -41,7 +40,6 @@ if (-not $ffmpeg) {
 Write-Host "==> Downloading yt-audio.py"
 Invoke-WebRequest -Uri $ScriptUrl -OutFile (Join-Path $InstallDir "yt-audio.py")
 
-# Add wrapper to PATH
 $bat = Join-Path $InstallDir "yt-audio.bat"
 $batContent = "@echo off`r`npython `"$InstallDir\yt-audio.py`" %*`r`n"
 Set-Content -Path $bat -Value $batContent -Encoding ASCII
