@@ -1,4 +1,4 @@
-##Support my work: https://buymeacoffee.com/genghiskhan
+## Support my work: https://buymeacoffee.com/genghiskhan
 
 Portable youtube audio downloader for windows, mac and linux (command-line)
 ANDROID VERSION Coming soon but you can still run it on android via Termux.
