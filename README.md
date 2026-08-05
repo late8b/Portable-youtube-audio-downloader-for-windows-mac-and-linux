@@ -1,7 +1,16 @@
 ## Support my work: https://buymeacoffee.com/genghiskhan
 
 Portable youtube audio downloader for windows, mac and linux (command-line)
-ANDROID VERSION Coming soon but you can still run it on android via Termux.
+ANDROID APK version coming soon
+
+## Highlights
+
+- 🎧 **YouTube to MP3** — downloads audio and auto-converts to high-quality MP3
+- 🔇 **No ads, no trackers, no bloat** — just a single lightweight script
+- 🌙 **Works with your browser closed** — uses your saved YouTube login automatically
+- 🧵 **Batch download** — multiple videos with a single command
+- 🌍 **Cross-platform** — Windows, macOS, Linux, Android (Termux)
+- 🔓 **Free & open source** — GPL-3.0, forever free
 
 ## Prerequisites
 
