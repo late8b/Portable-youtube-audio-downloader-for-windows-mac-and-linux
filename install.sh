@@ -3,7 +3,7 @@
 # One-line install:  curl -fsSL <URL> | bash
 set -euo pipefail
 
-SCRIPT_URL="${YT_AUDIO_URL:-https://raw.githubusercontent.com/YOUR_USER/yt-audio/main/yt-audio.py}"
+SCRIPT_URL="${YT_AUDIO_URL:-https://raw.githubusercontent.com/late8b/Portable-youtube-audio-downloader-for-windows-mac-and-linux/main/yt-audio.py}"
 INSTALL_DIR="${YT_AUDIO_INSTALL_DIR:-$HOME/bin}"
 PYTHON="python3"
 
